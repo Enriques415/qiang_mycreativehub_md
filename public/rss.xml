@@ -6,7 +6,14 @@
     <atom:link href="https://digiwild.cc/rss.xml" rel="self" type="application/rss+xml" />
     <description>独立开发、AI 工作流与真实复盘，每两周一篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[每月三万买 Token，赚回来的不是算力]]></title>
+      <link>https://digiwild.cc/writing/token-bill-is-not-the-margin</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/token-bill-is-not-the-margin</guid>
+      <description><![CDATA[宁波一位一人公司创业者每月花三到五万买 Token，把多年电商经验蒸馏给 AI，服务六家客户；另一个外贸人花 125 元做出口语 App。同样的模型，账单差几百倍，差的不是算力，是你往系统里灌了多少判断。]]></description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[你的一句「不对」，是它夜里的课本]]></title>
       <link>https://digiwild.cc/writing/corrections-are-night-school</link>
