@@ -6,7 +6,14 @@
     <atom:link href="https://digiwild.cc/rss.xml" rel="self" type="application/rss+xml" />
     <description>独立开发、AI 工作流与真实复盘，每两周一篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[让 AI 写代码，别让它交图片]]></title>
+      <link>https://digiwild.cc/writing/ship-code-not-images</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/ship-code-not-images</guid>
+      <description><![CDATA[Simon Willison 用 Gemini 4 Neon 生成 SVG 海报，重点不是好看，是每一处都能改。一人公司真正该囤的不是图，是可修改、可版本化的交付物。]]></description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[每月三万买 Token，赚回来的不是算力]]></title>
       <link>https://digiwild.cc/writing/token-bill-is-not-the-margin</link>
