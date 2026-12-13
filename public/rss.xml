@@ -6,7 +6,77 @@
     <atom:link href="https://digiwild.cc/rss.xml" rel="self" type="application/rss+xml" />
     <description>独立开发、AI 工作流与真实复盘，每两周一篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[活变多了，作品没变多]]></title>
+      <link>https://digiwild.cc/writing/activity-is-not-output</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/activity-is-not-output</guid>
+      <description><![CDATA[12 月 7 日 Anthropic 与 MIT 的 960 人随机实验：拿到免费 Claude Code 的学者多开了 14% 的新课题，代码类环节被全面接管，六个月后提交的论文数量和质量都没动。12 月 8 日微软用一个 bash 赢了整套复杂 Agent 框架。两件事指向同一个结论，也顺手解释了我一直没想通的定价问题。]]></description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[最中立的那个工具，第一个被收编了]]></title>
+      <link>https://digiwild.cc/writing/neutrality-gets-priced-first</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/neutrality-gets-priced-first</guid>
+      <description><![CDATA[11 月 30 日 Cursor 改名 Grok Build，12 月 7 日 @Cursor 换成 @Build。真正值得记的不是新名字，而是 OpenAI 在 11 月 25 日已经正式停过一次供。一个人做生意，得先问清楚关键环节的上游是谁。]]></description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[App Store 谢幕那天，另一家把「改一改」做成了分发]]></title>
+      <link>https://digiwild.cc/writing/remix-not-download</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/remix-not-download</guid>
+      <description><![CDATA[12 月 10 日 Claude Explore 上线，主打一键复制别人做好的工具再改造，撞上 12 月 11 日 Custom GPTs 退役。分发单位从「下载量」变成「衍生版本数」——对一个人的生意来说，这比又一个 AI 应用商店重要得多。]]></description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[客服的脑子，开始住进 Git 仓库]]></title>
+      <link>https://digiwild.cc/writing/support-agent-in-git</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/support-agent-in-git</guid>
+      <description><![CDATA[12 月 9 日上线的 Onbox 把客服智能体的配置搬进 Claude Code：脑子写进 Git 仓库，每条事实都要溯源，超额度退款等人批。对一人公司来说，真正值钱的不是自动回复，而是可审阅、可回滚的岗位边界。]]></description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[代码写完那天，卡在演示视频上]]></title>
+      <link>https://digiwild.cc/writing/demo-video-is-the-last-mile</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/demo-video-is-the-last-mile</guid>
+      <description><![CDATA[12 月 7 日 OpenAI 给 Codex 上线 Capture 插件：一句话让 Agent 自己操作应用、录屏、剪辑，把演示视频挂到 PR 上。对一个人做生意来说，代码写完不是交付，让人看见它真的能跑才算。自动化接走了录制和剪辑，发布前那一眼仍归人。]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Agent 卡在等你，手机响了才算并行]]></title>
+      <link>https://digiwild.cc/writing/waiting-on-you</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/waiting-on-you</guid>
+      <description><![CDATA[12 月 3 日，Superlogical 把 Rex 开放给所有人：Activity Mode 把任务分成 working、waiting on you、done，手机能接上会话回答 Agent 的问题，CLI 让 Agent 自己驱动终端。一人公司缺的不是再开几路 Agent，而是卡住的那一路有没有叫醒你。]]></description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[网最差的地方，先跑起 50 个 AI 工具]]></title>
+      <link>https://digiwild.cc/writing/offline-ai-toolbox</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/offline-ai-toolbox</guid>
+      <description><![CDATA[12 月 4 日，一个人在 Show HN 放出 OfflaneAI：50 个浏览器工具，18 个带 AI，模型首次下载后离线可用、文件不上传。灵感来自商船上的慢网。对个人开发者，真正的启发不是模型多强，而是把推理成本搬到用户设备——约束越硬，产品越轻。]]></description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[客户在下班后敲门：一人公司的前台不该只有你]]></title>
+      <link>https://digiwild.cc/writing/customers-knock-after-hours</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/customers-knock-after-hours</guid>
+      <description><![CDATA[12 月 1 日，23 岁的 Yernar 卖掉车，独自做出 DOS AI：把 GPT 助手接进商户聊天工具，自动写日历、开发票，已建 251 个助手。最扎眼的是那条 55%——客户第一条消息多半在你下班后到。一人公司真正缺的不是产能，是有人值守的前台。]]></description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[平台把 CLI 递给 Agent：个人账号终于有了接口]]></title>
+      <link>https://digiwild.cc/writing/account-gets-a-cli</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/account-gets-a-cli</guid>
+      <description><![CDATA[12 月 4 日抖音开放平台上线连接抖音、AI 分身、兴趣卡三个 CLI，让 Agent 能读账号、备稿、发视频、回评论，但每次写入都要人确认；登录两周过期，禁止读 cookie，企业号暂不支持。对个人创作者，重点不是自动化，而是平台终于把账号做成了一份有边界的接口。]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[能力够了，手感不够：个人 Agent 的真正门槛]]></title>
+      <link>https://digiwild.cc/writing/feel-over-capability</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/feel-over-capability</guid>
+      <description><![CDATA[12 月 2 日 Founders 访谈里，Instinct 创始人 Noah Shinn 说个人助理的第一优先级不是 AI 能力，而是可理解、可预测；广告推荐会毁掉信任。一个人用 AI 跑生意，能力早就不稀缺，敢把活交出去才稀缺。]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[聊天窗口能下命令，当不了账本]]></title>
       <link>https://digiwild.cc/writing/chat-is-not-the-ledger</link>
