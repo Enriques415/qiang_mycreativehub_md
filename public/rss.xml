@@ -6,7 +6,14 @@
     <atom:link href="https://digiwild.cc/rss.xml" rel="self" type="application/rss+xml" />
     <description>独立开发、AI 工作流与真实复盘，每两周一篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[跑通不算数，能退回来才算]]></title>
+      <link>https://digiwild.cc/writing/passing-is-not-recoverable</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/passing-is-not-recoverable</guid>
+      <description><![CDATA[12 月 3 日 EY 与牛津经济研究院调查 1,754 位高层：99% 说过去一年 AI Agent 至少出过一次错，只有 6% 能在错动作造成影响前拦住并恢复。12 月 11 日 GPT-6.3 Astra 把单任务最长执行时间拉到 24 小时，价格一分没涨。两条消息说的是同一件事：跑通正在变便宜，退回上一个好状态越来越贵。]]></description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[活变多了，作品没变多]]></title>
       <link>https://digiwild.cc/writing/activity-is-not-output</link>

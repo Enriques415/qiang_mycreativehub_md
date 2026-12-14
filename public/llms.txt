@@ -13,16 +13,16 @@
 
 ## 精选文章
 
+- [跑通不算数，能退回来才算](https://digiwild.cc/writing/passing-is-not-recoverable)：12 月 3 日 EY 与牛津经济研究院调查 1,754 位高层：99% 说过去一年 AI Agent 至少出过一次错，只有 6% 能在错动作造成影响前拦住并恢复。12 月 11 日 GPT-6.3 Astra 把单任务最长执行时间拉到 24 小时，价格一分没涨。两条消息说的是同一件事：跑通正在变便宜，退回上一个好状态越来越贵。
 - [活变多了，作品没变多](https://digiwild.cc/writing/activity-is-not-output)：12 月 7 日 Anthropic 与 MIT 的 960 人随机实验：拿到免费 Claude Code 的学者多开了 14% 的新课题，代码类环节被全面接管，六个月后提交的论文数量和质量都没动。12 月 8 日微软用一个 bash 赢了整套复杂 Agent 框架。两件事指向同一个结论，也顺手解释了我一直没想通的定价问题。
 - [最中立的那个工具，第一个被收编了](https://digiwild.cc/writing/neutrality-gets-priced-first)：11 月 30 日 Cursor 改名 Grok Build，12 月 7 日 @Cursor 换成 @Build。真正值得记的不是新名字，而是 OpenAI 在 11 月 25 日已经正式停过一次供。一个人做生意，得先问清楚关键环节的上游是谁。
 - [App Store 谢幕那天，另一家把「改一改」做成了分发](https://digiwild.cc/writing/remix-not-download)：12 月 10 日 Claude Explore 上线，主打一键复制别人做好的工具再改造，撞上 12 月 11 日 Custom GPTs 退役。分发单位从「下载量」变成「衍生版本数」——对一个人的生意来说，这比又一个 AI 应用商店重要得多。
 - [客服的脑子，开始住进 Git 仓库](https://digiwild.cc/writing/support-agent-in-git)：12 月 9 日上线的 Onbox 把客服智能体的配置搬进 Claude Code：脑子写进 Git 仓库，每条事实都要溯源，超额度退款等人批。对一人公司来说，真正值钱的不是自动回复，而是可审阅、可回滚的岗位边界。
-- [代码写完那天，卡在演示视频上](https://digiwild.cc/writing/demo-video-is-the-last-mile)：12 月 7 日 OpenAI 给 Codex 上线 Capture 插件：一句话让 Agent 自己操作应用、录屏、剪辑，把演示视频挂到 PR 上。对一个人做生意来说，代码写完不是交付，让人看见它真的能跑才算。自动化接走了录制和剪辑，发布前那一眼仍归人。
 
 ## 事实
 
 - 位置：中国上海
 - 语言：中文
-- 站内内容：40 篇文章、3 个上线产品、3 支视频、3 门在售课程
+- 站内内容：41 篇文章、3 个上线产品、3 支视频、3 门在售课程
 - 联系：https://digiwild.cc/about 页底部邮箱
 - 订阅：https://digiwild.cc/rss.xml
