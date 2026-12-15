@@ -6,7 +6,14 @@
     <atom:link href="https://digiwild.cc/rss.xml" rel="self" type="application/rss+xml" />
     <description>独立开发、AI 工作流与真实复盘，每两周一篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[代理变免费，你卖什么]]></title>
+      <link>https://digiwild.cc/writing/free-agent-what-do-you-sell</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/free-agent-what-do-you-sell</guid>
+      <description><![CDATA[12 月 14 日，Google 把 Gemini 的个人 Agent 免费推给美国、加拿大、澳洲的 18 岁以上个人账号：一次交办几件事、连上 Gmail 和日历、动手前先问你、挂了电话还继续跑；同一天 Anthropic 把 Claude Design 的独立站点正式关掉，塞回对话里。一开一关：代理能力在免费，界面在被吞并。一个人的生意还剩下什么可卖？]]></description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[跑通不算数，能退回来才算]]></title>
       <link>https://digiwild.cc/writing/passing-is-not-recoverable</link>
