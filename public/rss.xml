@@ -6,7 +6,14 @@
     <atom:link href="https://digiwild.cc/rss.xml" rel="self" type="application/rss+xml" />
     <description>独立开发、AI 工作流与真实复盘，每两周一篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[免费的是慢档，快档按小时算]]></title>
+      <link>https://digiwild.cc/writing/slow-is-free-fast-is-hourly</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/slow-is-free-fast-is-hourly</guid>
+      <description><![CDATA[12 月 15 日 OpenAI 放出 Skydive：不截屏，改看整块桌面的实时视频流，响应快 26 倍，OSWorld 2.1 单项任务从 11 分钟压到 2 分钟，而人类中位耗时是 1.6 小时。同一天 Google 把 macOS 的 Gemini 电脑操作免费开放。能力在免费，速度在收钱：Pro 500 一周的额度全砸进最快档只够 2.7 小时，折合每小时约 43 美元。代理第一次有了清清楚楚的时薪。]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[代理变免费，你卖什么]]></title>
       <link>https://digiwild.cc/writing/free-agent-what-do-you-sell</link>
