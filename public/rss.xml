@@ -6,7 +6,21 @@
     <atom:link href="https://digiwild.cc/rss.xml" rel="self" type="application/rss+xml" />
     <description>独立开发、AI 工作流与真实复盘，每两周一篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[同一个模型，换个壳贵一倍多]]></title>
+      <link>https://digiwild.cc/writing/same-model-different-shell</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/same-model-different-shell</guid>
+      <description><![CDATA[12 月 9 日 Vals AI 的 Harness Bench 把同一个模型塞进三个不同的编程壳里跑 155 道真题：分数差在 5 个百分点以内，单题成本最多差 2.4 倍，而且没有一个模型用自家原厂壳是最便宜的。12 月 16 日 OpenAI 又把 Codex 桌面端的默认审批交给另一个 AI「替我批准」。模型是同一颗，账单是壳写的——一个人做生意，那层壳才是你真正能拥有的东西。]]></description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[增长掉了，客户却没走]]></title>
+      <link>https://digiwild.cc/writing/growth-fell-customers-stayed</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/growth-fell-customers-stayed</guid>
+      <description><![CDATA[12 月 15 日 levelsio 贴出 ChartMogul 的数据：ARR 不到 30 万美元的 SaaS，年增长中位数三年里从 21.6% 掉到 2.0%。第二天 Marc Köhlbrugge 补了一个很少人提的数：同一批公司的年客户留存，从 52.4% 到 52.2%，几乎没动。老客户没跑，掉下去的是新客户。一个人做生意，先分清是哪一头在漏。]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[免费的是慢档，快档按小时算]]></title>
       <link>https://digiwild.cc/writing/slow-is-free-fast-is-hourly</link>

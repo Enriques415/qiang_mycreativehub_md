@@ -13,16 +13,16 @@
 
 ## 精选文章
 
+- [同一个模型，换个壳贵一倍多](https://digiwild.cc/writing/same-model-different-shell)：12 月 9 日 Vals AI 的 Harness Bench 把同一个模型塞进三个不同的编程壳里跑 155 道真题：分数差在 5 个百分点以内，单题成本最多差 2.4 倍，而且没有一个模型用自家原厂壳是最便宜的。12 月 16 日 OpenAI 又把 Codex 桌面端的默认审批交给另一个 AI「替我批准」。模型是同一颗，账单是壳写的——一个人做生意，那层壳才是你真正能拥有的东西。
+- [增长掉了，客户却没走](https://digiwild.cc/writing/growth-fell-customers-stayed)：12 月 15 日 levelsio 贴出 ChartMogul 的数据：ARR 不到 30 万美元的 SaaS，年增长中位数三年里从 21.6% 掉到 2.0%。第二天 Marc Köhlbrugge 补了一个很少人提的数：同一批公司的年客户留存，从 52.4% 到 52.2%，几乎没动。老客户没跑，掉下去的是新客户。一个人做生意，先分清是哪一头在漏。
 - [免费的是慢档，快档按小时算](https://digiwild.cc/writing/slow-is-free-fast-is-hourly)：12 月 15 日 OpenAI 放出 Skydive：不截屏，改看整块桌面的实时视频流，响应快 26 倍，OSWorld 2.1 单项任务从 11 分钟压到 2 分钟，而人类中位耗时是 1.6 小时。同一天 Google 把 macOS 的 Gemini 电脑操作免费开放。能力在免费，速度在收钱：Pro 500 一周的额度全砸进最快档只够 2.7 小时，折合每小时约 43 美元。代理第一次有了清清楚楚的时薪。
 - [代理变免费，你卖什么](https://digiwild.cc/writing/free-agent-what-do-you-sell)：12 月 14 日，Google 把 Gemini 的个人 Agent 免费推给美国、加拿大、澳洲的 18 岁以上个人账号：一次交办几件事、连上 Gmail 和日历、动手前先问你、挂了电话还继续跑；同一天 Anthropic 把 Claude Design 的独立站点正式关掉，塞回对话里。一开一关：代理能力在免费，界面在被吞并。一个人的生意还剩下什么可卖？
 - [跑通不算数，能退回来才算](https://digiwild.cc/writing/passing-is-not-recoverable)：12 月 3 日 EY 与牛津经济研究院调查 1,754 位高层：99% 说过去一年 AI Agent 至少出过一次错，只有 6% 能在错动作造成影响前拦住并恢复。12 月 11 日 GPT-6.3 Astra 把单任务最长执行时间拉到 24 小时，价格一分没涨。两条消息说的是同一件事：跑通正在变便宜，退回上一个好状态越来越贵。
-- [活变多了，作品没变多](https://digiwild.cc/writing/activity-is-not-output)：12 月 7 日 Anthropic 与 MIT 的 960 人随机实验：拿到免费 Claude Code 的学者多开了 14% 的新课题，代码类环节被全面接管，六个月后提交的论文数量和质量都没动。12 月 8 日微软用一个 bash 赢了整套复杂 Agent 框架。两件事指向同一个结论，也顺手解释了我一直没想通的定价问题。
-- [最中立的那个工具，第一个被收编了](https://digiwild.cc/writing/neutrality-gets-priced-first)：11 月 30 日 Cursor 改名 Grok Build，12 月 7 日 @Cursor 换成 @Build。真正值得记的不是新名字，而是 OpenAI 在 11 月 25 日已经正式停过一次供。一个人做生意，得先问清楚关键环节的上游是谁。
 
 ## 事实
 
 - 位置：中国上海
 - 语言：中文
-- 站内内容：43 篇文章、3 个上线产品、3 支视频、3 门在售课程
+- 站内内容：45 篇文章、3 个上线产品、3 支视频、3 门在售课程
 - 联系：https://digiwild.cc/about 页底部邮箱
 - 订阅：https://digiwild.cc/rss.xml
