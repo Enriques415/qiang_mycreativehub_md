@@ -6,7 +6,21 @@
     <atom:link href="https://digiwild.cc/rss.xml" rel="self" type="application/rss+xml" />
     <description>独立开发、AI 工作流与真实复盘，每两周一篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[脑力活和体力活，分开付钱]]></title>
+      <link>https://digiwild.cc/writing/brain-and-brawn-billed-apart</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/brain-and-brawn-billed-apart</guid>
+      <description><![CDATA[12 月 13 日 MiniMax 把 DeepSeek-V4.1-Flash 装进自家订阅：同 111 项研发任务，全用旗舰每题 12.87 元，旗舰只负责拆解和验收、便宜模型负责跑腿，每题 3.63 元，省 72%。反过来让便宜模型指挥、旗舰写代码，成本反而贵 8%。同一天，Kimi K3 从订阅里被下架，上线不到五个月。一个人用 AI 做生意，账要按两层算：脑子按旗舰价，手按 Flash 价。]]></description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[效率涨了，收入没动]]></title>
+      <link>https://digiwild.cc/writing/productivity-up-pay-flat</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/productivity-up-pay-flat</guid>
+      <description><![CDATA[12 月 15 日 Anthropic 经济指数报告：AI 暴露高的行业，人均产出比 2022 年底多了 20% 以上，其他行业只多 3%，工资却没看出差别。雇员和自雇都说效率涨了，预期 AI 让自己收入变好的，雇员 49%，自雇 69%。效率是自己的，收入要另算。]]></description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[同一个模型，换个壳贵一倍多]]></title>
       <link>https://digiwild.cc/writing/same-model-different-shell</link>
