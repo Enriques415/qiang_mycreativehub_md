@@ -6,12 +6,26 @@
     <atom:link href="https://digiwild.cc/rss.xml" rel="self" type="application/rss+xml" />
     <description>独立开发、AI 工作流与真实复盘，每两周一篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[人在环里，只答对一半]]></title>
+      <link>https://digiwild.cc/writing/in-the-loop-half-right</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/in-the-loop-half-right</guid>
+      <description><![CDATA[12 月 18 日 OpenAI 发了一份量自己人的报告：94 名研究员对着自己刚用完的 Codex 会话做选择题，对自己评「最重要」的决策，答对率 51%，乱蒙是 33%。Codex 在最终回答里交代的决策不到一半，反对平均要等一个半小时。提需求越来越便宜，认真核对一眼的那一环，反而成了最贵的。]]></description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[脑力活和体力活，分开付钱]]></title>
       <link>https://digiwild.cc/writing/brain-and-brawn-billed-apart</link>
       <guid isPermaLink="true">https://digiwild.cc/writing/brain-and-brawn-billed-apart</guid>
       <description><![CDATA[12 月 13 日 MiniMax 把 DeepSeek-V4.1-Flash 装进自家订阅：同 111 项研发任务，全用旗舰每题 12.87 元，旗舰只负责拆解和验收、便宜模型负责跑腿，每题 3.63 元，省 72%。反过来让便宜模型指挥、旗舰写代码，成本反而贵 8%。同一天，Kimi K3 从订阅里被下架，上线不到五个月。一个人用 AI 做生意，账要按两层算：脑子按旗舰价，手按 Flash 价。]]></description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[少改不该动的，比写得快值钱]]></title>
+      <link>https://digiwild.cc/writing/fewer-reverts-beat-faster-code</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/fewer-reverts-beat-faster-code</guid>
+      <description><![CDATA[12 月 18 日 Google 发布 Gemini Helium，比起便宜和提速，更值得看的是它公布的一组克制指标：不请自来的动作少了一半以上，编造减少近一半，开发者取消或撤销修改的比例低了 40%。一个人用 AI 干活，最贵的从来不是 token，而是替它擦屁股的时间。]]></description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

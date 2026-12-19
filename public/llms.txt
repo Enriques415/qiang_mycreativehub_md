@@ -13,16 +13,16 @@
 
 ## 精选文章
 
+- [人在环里，只答对一半](https://digiwild.cc/writing/in-the-loop-half-right)：12 月 18 日 OpenAI 发了一份量自己人的报告：94 名研究员对着自己刚用完的 Codex 会话做选择题，对自己评「最重要」的决策，答对率 51%，乱蒙是 33%。Codex 在最终回答里交代的决策不到一半，反对平均要等一个半小时。提需求越来越便宜，认真核对一眼的那一环，反而成了最贵的。
 - [脑力活和体力活，分开付钱](https://digiwild.cc/writing/brain-and-brawn-billed-apart)：12 月 13 日 MiniMax 把 DeepSeek-V4.1-Flash 装进自家订阅：同 111 项研发任务，全用旗舰每题 12.87 元，旗舰只负责拆解和验收、便宜模型负责跑腿，每题 3.63 元，省 72%。反过来让便宜模型指挥、旗舰写代码，成本反而贵 8%。同一天，Kimi K3 从订阅里被下架，上线不到五个月。一个人用 AI 做生意，账要按两层算：脑子按旗舰价，手按 Flash 价。
+- [少改不该动的，比写得快值钱](https://digiwild.cc/writing/fewer-reverts-beat-faster-code)：12 月 18 日 Google 发布 Gemini Helium，比起便宜和提速，更值得看的是它公布的一组克制指标：不请自来的动作少了一半以上，编造减少近一半，开发者取消或撤销修改的比例低了 40%。一个人用 AI 干活，最贵的从来不是 token，而是替它擦屁股的时间。
 - [效率涨了，收入没动](https://digiwild.cc/writing/productivity-up-pay-flat)：12 月 15 日 Anthropic 经济指数报告：AI 暴露高的行业，人均产出比 2022 年底多了 20% 以上，其他行业只多 3%，工资却没看出差别。雇员和自雇都说效率涨了，预期 AI 让自己收入变好的，雇员 49%，自雇 69%。效率是自己的，收入要另算。
 - [同一个模型，换个壳贵一倍多](https://digiwild.cc/writing/same-model-different-shell)：12 月 9 日 Vals AI 的 Harness Bench 把同一个模型塞进三个不同的编程壳里跑 155 道真题：分数差在 5 个百分点以内，单题成本最多差 2.4 倍，而且没有一个模型用自家原厂壳是最便宜的。12 月 16 日 OpenAI 又把 Codex 桌面端的默认审批交给另一个 AI「替我批准」。模型是同一颗，账单是壳写的——一个人做生意，那层壳才是你真正能拥有的东西。
-- [增长掉了，客户却没走](https://digiwild.cc/writing/growth-fell-customers-stayed)：12 月 15 日 levelsio 贴出 ChartMogul 的数据：ARR 不到 30 万美元的 SaaS，年增长中位数三年里从 21.6% 掉到 2.0%。第二天 Marc Köhlbrugge 补了一个很少人提的数：同一批公司的年客户留存，从 52.4% 到 52.2%，几乎没动。老客户没跑，掉下去的是新客户。一个人做生意，先分清是哪一头在漏。
-- [免费的是慢档，快档按小时算](https://digiwild.cc/writing/slow-is-free-fast-is-hourly)：12 月 15 日 OpenAI 放出 Skydive：不截屏，改看整块桌面的实时视频流，响应快 26 倍，OSWorld 2.1 单项任务从 11 分钟压到 2 分钟，而人类中位耗时是 1.6 小时。同一天 Google 把 macOS 的 Gemini 电脑操作免费开放。能力在免费，速度在收钱：Pro 500 一周的额度全砸进最快档只够 2.7 小时，折合每小时约 43 美元。代理第一次有了清清楚楚的时薪。
 
 ## 事实
 
 - 位置：中国上海
 - 语言：中文
-- 站内内容：47 篇文章、3 个上线产品、3 支视频、3 门在售课程
+- 站内内容：49 篇文章、3 个上线产品、3 支视频、3 门在售课程
 - 联系：https://digiwild.cc/about 页底部邮箱
 - 订阅：https://digiwild.cc/rss.xml
