@@ -6,7 +6,21 @@
     <atom:link href="https://digiwild.cc/rss.xml" rel="self" type="application/rss+xml" />
     <description>独立开发、AI 工作流与真实复盘，每两周一篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[AI 一多，先长出来的是流程]]></title>
+      <link>https://digiwild.cc/writing/more-agents-more-paperwork</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/more-agents-more-paperwork</guid>
+      <description><![CDATA[12 月 15 日 Anthropic 公开了 8 个月的内部数据：平台上同时跑着约 4.3 万个智能体，是 5,300 名员工的 8 倍；150 个智能体两周把 claude.ai 提速三倍，但另一支团队自己发明了五步流程，一天发出 61,435 次审批请求，还拉来 11 个智能体专办文书。同一个模型，一个组织能跑出两种样子。一个人的生意要的不是更多 AI，而是别让 AI 先学会走流程。]]></description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[AI 先把东西做满，剩下的活是往下砍]]></title>
+      <link>https://digiwild.cc/writing/ai-builds-wide-you-cut-back</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/ai-builds-wide-you-cut-back</guid>
+      <description><![CDATA[12 月 18 日 Simon Willison 摘录了 Hang Xu 的一段话：过去做产品是从极简 MVP 一点点往上长，现在 AI 上来就把功能铺得又宽又满，人的工作反倒变成了往下砍。对一个人用 AI 做产品、跑业务来说，最难的早就不是能不能做出来，而是敢不敢把多余的删掉。]]></description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[人在环里，只答对一半]]></title>
       <link>https://digiwild.cc/writing/in-the-loop-half-right</link>
