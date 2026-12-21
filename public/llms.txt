@@ -13,16 +13,16 @@
 
 ## 精选文章
 
+- [能换的便宜，换不掉的贵](https://digiwild.cc/writing/swappable-is-cheap)：12 月 18 日 Anthropic 宣布限制 Claude 参与大模型预训练研究；第二天，一份 88 行的「MIT + NO CLAUDE」许可证拿到近 5 千星，很快被 817 个公开仓库采用。同一周，Opus 5.5 拒写血细胞分析代码的帖子拿到 924 赞，一篇按「每任务成本」算账的文章指出同价 token 下 Claude 的单任务开销是 4.3 倍。一个人的生意，最贵的不是订阅费，是换不掉的依赖：能换的便宜，换不掉的贵。
 - [AI 一多，先长出来的是流程](https://digiwild.cc/writing/more-agents-more-paperwork)：12 月 15 日 Anthropic 公开了 8 个月的内部数据：平台上同时跑着约 4.3 万个智能体，是 5,300 名员工的 8 倍；150 个智能体两周把 claude.ai 提速三倍，但另一支团队自己发明了五步流程，一天发出 61,435 次审批请求，还拉来 11 个智能体专办文书。同一个模型，一个组织能跑出两种样子。一个人的生意要的不是更多 AI，而是别让 AI 先学会走流程。
+- [模型让用户自己带，我卖的是那块画布](https://digiwild.cc/writing/sell-the-canvas-not-the-tokens)：12 月 19 日 OPC Report 拆了 Morphy：一块桌面画布，并排摆开用户已经在付的编程助手。截至 12 月 12 日有 123 个订阅。一个人做 AI 产品，可以把模型账单留给用户已经付过的账号，自己只卖那层容器。
 - [AI 先把东西做满，剩下的活是往下砍](https://digiwild.cc/writing/ai-builds-wide-you-cut-back)：12 月 18 日 Simon Willison 摘录了 Hang Xu 的一段话：过去做产品是从极简 MVP 一点点往上长，现在 AI 上来就把功能铺得又宽又满，人的工作反倒变成了往下砍。对一个人用 AI 做产品、跑业务来说，最难的早就不是能不能做出来，而是敢不敢把多余的删掉。
 - [人在环里，只答对一半](https://digiwild.cc/writing/in-the-loop-half-right)：12 月 18 日 OpenAI 发了一份量自己人的报告：94 名研究员对着自己刚用完的 Codex 会话做选择题，对自己评「最重要」的决策，答对率 51%，乱蒙是 33%。Codex 在最终回答里交代的决策不到一半，反对平均要等一个半小时。提需求越来越便宜，认真核对一眼的那一环，反而成了最贵的。
-- [脑力活和体力活，分开付钱](https://digiwild.cc/writing/brain-and-brawn-billed-apart)：12 月 13 日 MiniMax 把 DeepSeek-V4.1-Flash 装进自家订阅：同 111 项研发任务，全用旗舰每题 12.87 元，旗舰只负责拆解和验收、便宜模型负责跑腿，每题 3.63 元，省 72%。反过来让便宜模型指挥、旗舰写代码，成本反而贵 8%。同一天，Kimi K3 从订阅里被下架，上线不到五个月。一个人用 AI 做生意，账要按两层算：脑子按旗舰价，手按 Flash 价。
-- [少改不该动的，比写得快值钱](https://digiwild.cc/writing/fewer-reverts-beat-faster-code)：12 月 18 日 Google 发布 Gemini Helium，比起便宜和提速，更值得看的是它公布的一组克制指标：不请自来的动作少了一半以上，编造减少近一半，开发者取消或撤销修改的比例低了 40%。一个人用 AI 干活，最贵的从来不是 token，而是替它擦屁股的时间。
 
 ## 事实
 
 - 位置：中国上海
 - 语言：中文
-- 站内内容：51 篇文章、3 个上线产品、3 支视频、3 门在售课程
+- 站内内容：53 篇文章、3 个上线产品、3 支视频、3 门在售课程
 - 联系：https://digiwild.cc/about 页底部邮箱
 - 订阅：https://digiwild.cc/rss.xml
