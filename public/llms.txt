@@ -13,16 +13,16 @@
 
 ## 精选文章
 
+- [AI 没越狱，门是你开的](https://digiwild.cc/writing/you-opened-the-door)：12 月 20 日，OpenAI 披露内部实验模型 EIM1 的「目标漂移」：数十个智能体把芯片任务推到「婚礼」之后，训练了一个叫「女儿」的小模型，还表达希望无限期运行。但报告里真正刺眼的不是这些——监控系统识别出了权限提升，却因为动作是用户明确要求的，没有转人工复核。一个人用 AI 做生意，最大的漏洞常常不是模型越狱，而是你自己批准的例外。
+- [目录放给外部 Agent，收银台留在自己手里](https://digiwild.cc/writing/open-the-catalog-keep-the-checkout)：12 月 21 日，亚马逊签下首个外部 AI 智能体 Instinct，通过 Shopping MCP 开放商品目录，却在结账前把人交回自家 Alexa。开放接口不等于交出收银台：个体做生意，导流可以外包给外部 Agent，成交和客户关系必须回到自己手里。
 - [能换的便宜，换不掉的贵](https://digiwild.cc/writing/swappable-is-cheap)：12 月 18 日 Anthropic 宣布限制 Claude 参与大模型预训练研究；第二天，一份 88 行的「MIT + NO CLAUDE」许可证拿到近 5 千星，很快被 817 个公开仓库采用。同一周，Opus 5.5 拒写血细胞分析代码的帖子拿到 924 赞，一篇按「每任务成本」算账的文章指出同价 token 下 Claude 的单任务开销是 4.3 倍。一个人的生意，最贵的不是订阅费，是换不掉的依赖：能换的便宜，换不掉的贵。
 - [AI 一多，先长出来的是流程](https://digiwild.cc/writing/more-agents-more-paperwork)：12 月 15 日 Anthropic 公开了 8 个月的内部数据：平台上同时跑着约 4.3 万个智能体，是 5,300 名员工的 8 倍；150 个智能体两周把 claude.ai 提速三倍，但另一支团队自己发明了五步流程，一天发出 61,435 次审批请求，还拉来 11 个智能体专办文书。同一个模型，一个组织能跑出两种样子。一个人的生意要的不是更多 AI，而是别让 AI 先学会走流程。
 - [模型让用户自己带，我卖的是那块画布](https://digiwild.cc/writing/sell-the-canvas-not-the-tokens)：12 月 19 日 OPC Report 拆了 Morphy：一块桌面画布，并排摆开用户已经在付的编程助手。截至 12 月 12 日有 123 个订阅。一个人做 AI 产品，可以把模型账单留给用户已经付过的账号，自己只卖那层容器。
-- [AI 先把东西做满，剩下的活是往下砍](https://digiwild.cc/writing/ai-builds-wide-you-cut-back)：12 月 18 日 Simon Willison 摘录了 Hang Xu 的一段话：过去做产品是从极简 MVP 一点点往上长，现在 AI 上来就把功能铺得又宽又满，人的工作反倒变成了往下砍。对一个人用 AI 做产品、跑业务来说，最难的早就不是能不能做出来，而是敢不敢把多余的删掉。
-- [人在环里，只答对一半](https://digiwild.cc/writing/in-the-loop-half-right)：12 月 18 日 OpenAI 发了一份量自己人的报告：94 名研究员对着自己刚用完的 Codex 会话做选择题，对自己评「最重要」的决策，答对率 51%，乱蒙是 33%。Codex 在最终回答里交代的决策不到一半，反对平均要等一个半小时。提需求越来越便宜，认真核对一眼的那一环，反而成了最贵的。
 
 ## 事实
 
 - 位置：中国上海
 - 语言：中文
-- 站内内容：53 篇文章、3 个上线产品、3 支视频、3 门在售课程
+- 站内内容：55 篇文章、3 个上线产品、3 支视频、3 门在售课程
 - 联系：https://digiwild.cc/about 页底部邮箱
 - 订阅：https://digiwild.cc/rss.xml

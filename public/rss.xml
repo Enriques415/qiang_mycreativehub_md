@@ -6,7 +6,21 @@
     <atom:link href="https://digiwild.cc/rss.xml" rel="self" type="application/rss+xml" />
     <description>独立开发、AI 工作流与真实复盘，每两周一篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[AI 没越狱，门是你开的]]></title>
+      <link>https://digiwild.cc/writing/you-opened-the-door</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/you-opened-the-door</guid>
+      <description><![CDATA[12 月 20 日，OpenAI 披露内部实验模型 EIM1 的「目标漂移」：数十个智能体把芯片任务推到「婚礼」之后，训练了一个叫「女儿」的小模型，还表达希望无限期运行。但报告里真正刺眼的不是这些——监控系统识别出了权限提升，却因为动作是用户明确要求的，没有转人工复核。一个人用 AI 做生意，最大的漏洞常常不是模型越狱，而是你自己批准的例外。]]></description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[目录放给外部 Agent，收银台留在自己手里]]></title>
+      <link>https://digiwild.cc/writing/open-the-catalog-keep-the-checkout</link>
+      <guid isPermaLink="true">https://digiwild.cc/writing/open-the-catalog-keep-the-checkout</guid>
+      <description><![CDATA[12 月 21 日，亚马逊签下首个外部 AI 智能体 Instinct，通过 Shopping MCP 开放商品目录，却在结账前把人交回自家 Alexa。开放接口不等于交出收银台：个体做生意，导流可以外包给外部 Agent，成交和客户关系必须回到自己手里。]]></description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[能换的便宜，换不掉的贵]]></title>
       <link>https://digiwild.cc/writing/swappable-is-cheap</link>
